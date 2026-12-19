@@ -6,19 +6,52 @@
 
 <p align="center">Last72 帮你选出最值得练的题，用大白话讲透解法，再盖住答案考你一次。</p>
 
-<p align="center">
-  <strong><a href="NotebookLM.md">复制 Gemini Notebook 提示词 ↗</a></strong>　 · 　<a href="#try">先试一道题</a>　 · 　<a href="#local">用 AI Agent</a>
-</p>
+## 两种用法，选你顺手的
 
-<p align="center"><a href="https://github.com/CodaOffMap/Last72/releases/latest/download/Last72-skill.zip">下载通用 Agent Skill</a>　 · 　<a href="https://github.com/CodaOffMap/Last72/releases/latest">查看全部下载</a></p>
+| 你平时怎么复习？ | 从这里开始 |
+| --- | --- |
+| **推荐 · Gemini Notebook**　课件多，想随时查老师的原话和出处。 | [配置课程笔记本 ↓](#notebook) |
+| **任意 AI Agent**　习惯用自己的助手，想直接拿作业开练。 | [复制指令或安装 Skill ↓](#local) |
 
-## 明早就考，几百页课件从哪儿翻起？
+两种方式都能带你从零开始，逐题练到能独立解答。**选一种就够了。**
 
-**先找两份东西。** 老师最后一节复习课的记录，和这学期布置过的作业。前者告诉你老师强调了什么，后者告诉你试卷上的问题可能长什么样。
+<a id="notebook"></a>
 
-1. 打开 [Gemini Notebook](https://notebooklm.google.com/)（原 NotebookLM），新建或打开这门课的笔记本，选中相关资料。手头只有一张作业也能开始。
-2. 打开 [Last72 提示词](NotebookLM.md)，复制全文，粘贴进笔记本的**对话框**。
-3. **选一个倒计时**，把里面的话加在末尾，一起发送。
+### ① Gemini Notebook · 推荐
+
+1. **放入资料。** 在 [Gemini Notebook](https://notebook.google.com/)（原 NotebookLM）打开这门课的笔记本。先选老师最后一节复习课的记录和作业，只有一张作业也能开始。
+2. **配置老师。** 复制 [Last72 提示词全文](NotebookLM.md)。在笔记本的「对话」面板点击 **配置对话** → **自定义**，把全文粘贴到「定义对话目标、风格或角色」下方的输入区。
+3. **保存配置。** 建议把「选择回答长度」设为 **较短**，点击 **保存**。回到聊天窗口，[发一句你的复习目标 ↓](#start)。
+
+> 提示词放在「配置对话」里。聊天时只要说你考什么、还剩多久、想练什么。手机上找不到设置时，可以用[网页版配置](https://support.google.com/gemininotebook/answer/16179559?hl=zh-Hans)。
+
+<a id="local"></a>
+
+### ② 任意 AI Agent · 用熟悉的助手直接开练
+
+- **能聊天就能用。** 打开 [Agent 指令](last72/SKILL.md)，从「Last72 · 期末复习教练」标题开始复制正文。把它和第一道题一起发给助手，就可以逐题练习。
+- **支持 Agent Skills？** [下载通用 Skill](https://github.com/CodaOffMap/Last72/releases/latest/download/Last72-skill.zip)，安装后说“用 Last72 带我复习高等数学”。有文件和代码工具的助手，还能帮你读课件、验算、画图和记录错题。
+
+<details>
+<summary>展开安装和本地资料整理说明</summary>
+
+1. 解压 [通用 Skill](https://github.com/CodaOffMap/Last72/releases/latest/download/Last72-skill.zip)，找到包含 `SKILL.md` 的 `last72` 文件夹。
+2. 按你的工具提供的安装方式导入整个文件夹，保留 `references/`。例如 Codex 可放在 `~/.agents/skills/last72/`，Claude Code 可放在 `~/.claude/skills/last72/`。`~` 代表用户主目录。
+3. 在新会话里告诉 Last72 科目。本机桌面可写时，默认使用 `Last72/高等数学/`，每科一个文件夹。你也可以指定已有目录。
+
+**不用先整理文件。** 把资料放进对应科目，优先放复习 PPT、最后几节课的录音或转写、平时作业。其他课件、课堂录音、个人笔记和往年卷也可以放进去。还能找老师要一份教学大纲，用来查漏。
+
+建目录、读取本课资料、本地转写和保存进度，Last72 会简短告知后直接做。涉及额外付费或向外部服务发送资料时才会请你确认。它会对照老师最后几节课强调的内容和作业，把明确的考试范围与推测的重点分开。
+
+在允许写入的课程目录中，复习路线、逐题进度和考前速览分别保存在 `review/plan.md`、`review/progress.md`、`review/cheatsheet.md`。
+
+</details>
+
+<a id="start"></a>
+
+## 离考试还有多久？
+
+选一句最像你现在情况的开场白，改成自己的科目和时间，直接发给 AI。
 
 <details open>
 <summary><strong>还剩一晚　｜　上课没跟上，先争取及格</strong></summary>
@@ -108,33 +141,6 @@
 | 今晚学不动了 | 记下我独立做对的题、靠提示才会的题和明天第一题。 |
 
 换对话时，把最后这份记录贴回去，就能从昨天卡住的地方继续。
-
-<a id="local"></a>
-
-## 所有 AI Agent 都能用吗？
-
-Last72 面向所有能接收文本指令的 AI Agent。可以直接粘贴使用，也可以安装为 Skill。
-
-**支持 Agent Skills**　[下载通用 Skill](https://github.com/CodaOffMap/Last72/releases/latest/download/Last72-skill.zip)，安装解压出的 [last72 文件夹](last72/)，然后说“用 Last72 带我复习高等数学”。
-
-**只支持聊天**　打开 [SKILL.md](last72/SKILL.md)，从「Last72 · 期末复习教练」标题开始复制正文，和第一道题一起发给 AI。暂停时保存续学记录，下次贴回来即可。
-
-能否读文件、运行代码、转写或保存进度，取决于你使用的助手和权限。只有对话功能也能逐题练习。
-
-<details>
-<summary>展开安装和本地资料整理说明</summary>
-
-1. [下载并解压](https://github.com/CodaOffMap/Last72/archive/refs/heads/main.zip)，找到含有 `SKILL.md` 的内层 `last72` 文件夹。
-2. 按你的工具提供的安装方式导入整个文件夹，保留 `references/`。例如 Codex 可放在 `~/.agents/skills/last72/`，Claude Code 可放在 `~/.claude/skills/last72/`。`~` 代表用户主目录。
-3. 在新会话里告诉 Last72 科目。本机桌面可写时，默认使用 `Last72/高等数学/`，每科一个文件夹。你也可以指定已有目录。
-
-**不用先整理文件。** 把资料放进对应科目，优先放复习 PPT、最后几节课的录音或转写、平时作业。其他课件、课堂录音、个人笔记和往年卷也可以放进去。还能找老师要一份教学大纲，用来查漏。
-
-建目录、读取本课资料、本地转写和保存进度，Last72 会简短告知后直接做。涉及额外付费或向外部服务发送资料时才会请你确认。它会对照老师最后几节课强调的内容和作业，把明确的考试范围与推测的重点分开。
-
-在允许写入的课程目录中，复习路线、逐题进度和考前速览分别保存在 `review/plan.md`、`review/progress.md`、`review/cheatsheet.md`。
-
-</details>
 
 ---
 
