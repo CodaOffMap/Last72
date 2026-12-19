@@ -7,14 +7,16 @@
 <p align="center">Last72 帮你选出最值得练的题，用大白话讲透解法，再盖住答案考你一次。</p>
 
 <p align="center">
-  <strong><a href="NotebookLM.md">拿走 NotebookLM 提示词 ↗</a></strong>　 · 　<a href="#try">先试一道题</a>　 · 　<a href="#local">用其他 AI 助手</a>
+  <strong><a href="NotebookLM.md">复制 Gemini Notebook 提示词 ↗</a></strong>　 · 　<a href="#try">先试一道题</a>　 · 　<a href="#local">用 AI Agent</a>
 </p>
+
+<p align="center"><a href="https://github.com/CodaOffMap/Last72/releases/latest/download/Last72-skill.zip">下载通用 Agent Skill</a>　 · 　<a href="https://github.com/CodaOffMap/Last72/releases/latest">查看全部下载</a></p>
 
 ## 明早就考，几百页课件从哪儿翻起？
 
 **先找两份东西。** 老师最后一节复习课的记录，和这学期布置过的作业。前者告诉你老师强调了什么，后者告诉你试卷上的问题可能长什么样。
 
-1. 打开 [NotebookLM](https://notebooklm.google.com/)，新建或打开这门课的笔记本，选中相关资料。手头只有一张作业也能开始。
+1. 打开 [Gemini Notebook](https://notebooklm.google.com/)（原 NotebookLM），新建或打开这门课的笔记本，选中相关资料。手头只有一张作业也能开始。
 2. 打开 [Last72 提示词](NotebookLM.md)，复制全文，粘贴进笔记本的**对话框**。
 3. **选一个倒计时**，把里面的话加在末尾，一起发送。
 
@@ -109,9 +111,11 @@
 
 <a id="local"></a>
 
-## 用其他 AI 助手，怎么开始？
+## 所有 AI Agent 都能用吗？
 
-**支持 Agent Skills**　安装 [last72 文件夹](last72/)，然后说“用 Last72 带我复习高等数学”。
+Last72 面向所有能接收文本指令的 AI Agent。可以直接粘贴使用，也可以安装为 Skill。
+
+**支持 Agent Skills**　[下载通用 Skill](https://github.com/CodaOffMap/Last72/releases/latest/download/Last72-skill.zip)，安装解压出的 [last72 文件夹](last72/)，然后说“用 Last72 带我复习高等数学”。
 
 **只支持聊天**　打开 [SKILL.md](last72/SKILL.md)，从「Last72 · 期末复习教练」标题开始复制正文，和第一道题一起发给 AI。暂停时保存续学记录，下次贴回来即可。
 
