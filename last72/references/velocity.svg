@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 460" width="960" height="460" role="img" aria-labelledby="title desc">
+<title id="title">小黑猫的速度与时间</title>
+<desc id="desc">小猫先向左跑，两秒后掉头向右。速度图像在横轴上下各围成一个三角形。</desc>
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#daceac" opacity=".48"/></pattern>
+ <g id="cat">
+  <path d="M-31 0L-32-32Q-32-39-25-34L-10-23Q0-25 10-23L26-34Q32-38 32-32L31 0C39 40-39 40-31 0" fill="#191730"/>
+  <g fill="#ffce51"><ellipse cx="-13" cy="2" rx="8" ry="9"/><ellipse cx="13" cy="2" rx="8" ry="9"/></g>
+  <path d="M-10-4v12m26-12v12" stroke="#18142f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M-3 12h6l-3 4Z" fill="#ffb18e"/>
+  <path d="M-22 9l-19-4m19 11-18 4M22 9l19-4m-19 11 18 4" stroke="#191730" stroke-width="3" stroke-linecap="round"/>
+ </g>
+</defs>
+<rect width="960" height="460" rx="22" fill="#fff6df"/>
+<rect width="960" height="460" rx="22" fill="url(#grid)"/>
+<path d="M148 236H492L148 380Z" fill="#c7bdf7"/>
+<path d="M492 236H836V92Z" fill="#ffcf54"/>
+<path d="M148 92H836V236M148 380H492V236" stroke="#928ca0" stroke-dasharray="7 7" stroke-width="2" fill="none"/>
+<path d="M148 417V50M110 236H903" stroke="#211e42" stroke-width="4"/>
+<path d="M148 35l-9 20h18ZM920 236l-21-9v18Z" fill="#211e42"/>
+<path d="M148 380L836 92" stroke="#373074" stroke-width="7" stroke-linecap="round"/>
+<g fill="#211e42"><circle cx="148" cy="380" r="7"/><circle cx="492" cy="236" r="7"/><circle cx="836" cy="92" r="7"/></g>
+<use xlink:href="#cat" x="253" y="118"/>
+<g fill="#211e42" font-size="28" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+<text x="175" y="55">速度（米/秒）</text><text x="763" y="326">时间（秒）</text>
+<text x="103" y="102">4</text><text x="85" y="390">−4</text><text x="106" y="270">0</text>
+<text x="484" y="276">2</text><text x="828" y="276">4</text>
+<g font-weight="bold"><text x="189" y="284">← 向左</text><text x="699" y="210">向右 →</text>
+<text x="316" y="126">先向左跑</text><text x="537" y="391">掉头后向右跑</text></g>
+</g></svg>

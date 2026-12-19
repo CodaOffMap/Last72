@@ -1,4 +1,0 @@
-interface:
-  display_name: "Last72"
-  short_description: "用老师的课件和作业找复习重点，逐题练到能独立解答"
-  default_prompt: "用 $last72 带我冲刺期末。先根据老师的资料排出复习顺序，再带我做第一道原题。"
