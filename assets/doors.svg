@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 410" width="960" height="410" role="img" aria-labelledby="title desc">
+<title id="title">小黑猫的两条出门路线</title>
+<desc id="desc">左边是一条依次通过三扇门的走廊，右边是三条各有一扇门的独立通道。</desc>
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#daceac" opacity=".48"/></pattern>
+ <g id="door" stroke="#211e42" stroke-width="4" stroke-linejoin="round">
+  <path d="M-28 39v-78h56v78" fill="#fff9e8"/>
+  <path d="M-21 39v-71h42v71" fill="#fbb725"/>
+  <path d="M-14-24H14V3H-14Z" fill="#ffe289" stroke-width="2"/>
+  <circle cx="11" cy="14" r="3.5" fill="#221f42" stroke="none"/>
+  <path d="M-33 39h66" stroke-linecap="round"/>
+ </g>
+ <g id="cat">
+  <path d="M-31 0L-32-32Q-32-39-25-34L-10-23Q0-25 10-23L26-34Q32-38 32-32L31 0C39 40-39 40-31 0" fill="#191730"/>
+  <g fill="#ffce51"><ellipse cx="-13" cy="2" rx="8" ry="9"/><ellipse cx="13" cy="2" rx="8" ry="9"/></g>
+  <path d="M-10-4v12m26-12v12" stroke="#18142f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M-3 12h6l-3 4Z" fill="#ffb18e"/>
+  <path d="M-22 9l-19-4m19 11-18 4M22 9l19-4m-19 11 18 4" stroke="#191730" stroke-width="3" stroke-linecap="round"/>
+ </g>
+ <g id="fish" stroke="#211e42" stroke-width="3.5" stroke-linejoin="round">
+  <path d="M-27 0Q-6-33 17-6L31-16v32L17 6Q-6 33-27 0Z" fill="#f28c59"/>
+  <circle cx="-12" cy="-2" r="2.8" fill="#211e42" stroke="none"/>
+  <path d="M0-12Q8 0 0 12" fill="none"/>
+ </g>
+ <path id="spark" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#ec8f23"/>
+</defs>
+<rect width="960" height="410" rx="22" fill="#fff6df"/>
+<rect width="960" height="410" rx="22" fill="url(#grid)"/>
+<path d="M480 24v362" stroke="#b8a98e" stroke-width="2" stroke-dasharray="7 8"/>
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="32" fill="#201e42" text-anchor="middle" font-weight="bold">
+ <text x="240" y="57">A　串联</text><text x="720" y="57">B　并联</text>
+ <g font-size="28"><text x="240" y="379">每扇门都得开</text><text x="720" y="379">任意一扇开就行</text></g>
+</g>
+<g fill="none" stroke="#6459be" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M68 205H414M551 205H886"/>
+ <path d="M607 205v-76q0-14 14-14h198q14 0 14 14v152q0 14-14 14H621q-14 0-14-14v-76"/>
+</g>
+<g fill="#6459be"><circle cx="607" cy="205" r="8"/><circle cx="833" cy="205" r="8"/></g>
+<use xlink:href="#cat" x="62" y="205"/><use xlink:href="#cat" x="542" y="205"/>
+<use xlink:href="#door" x="143" y="205"/><use xlink:href="#door" x="238" y="205"/><use xlink:href="#door" x="333" y="205"/>
+<use xlink:href="#door" x="720" y="115"/><use xlink:href="#door" x="720" y="205"/><use xlink:href="#door" x="720" y="295"/>
+<use xlink:href="#fish" x="418" y="205"/><use xlink:href="#fish" x="898" y="205"/>
+<use xlink:href="#spark" x="434" y="169"/><use xlink:href="#spark" x="914" y="169"/>
+</svg>
